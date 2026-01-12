@@ -1,0 +1,11 @@
+ID_Post;Tanggal;Platform;Jenis_Konten;Panjang_Konten;Jumlah_Hashtag;Jumlah_Tag;Jumlah_Media;Engagement;Share;Like;Comment;Popularitas
+1;01/01/2026;Instagram;Gambar;100;5;2;1;200;50;120;30;Tinggi
+2;02/01/2026;Twitter;Teks;280;2;0;0;40;5;30;5;Rendah
+3;03/01/2026;TikTok;Video;60;3;1;1;500;120;300;80;Tinggi
+4;04/01/2026;Facebook;Artikel;500;1;3;0;70;10;40;20;Sedang
+5;05/01/2026;Instagram;Video;90;4;1;1;300;60;180;40;Tinggi
+6;06/01/2026;Twitter;Teks;150;1;0;0;60;10;40;10;Sedang
+7;07/01/2026;TikTok;Video;45;2;1;1;420;100;280;40;Tinggi
+8;08/01/2026;Facebook;Artikel;350;0;2;0;90;20;50;20;Sedang
+9;09/01/2026;Instagram;Gambar;120;3;1;2;180;40;110;30;Sedang
+10;10/01/2026;Twitter;Teks;200;1;0;0;30;5;20;5;Rendah
